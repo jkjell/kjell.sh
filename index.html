@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>John Kjell Talks</title>
+<style>
+:root{--bg:#f7f6f2;--surface:#ffffff;--text:#1b1d22;--muted:#5d626d;--line:#e3e1da;--accent:#0b6e5f;--accent-soft:#e2f1ee;--chip:#efede6}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121418;--surface:#1b1e24;--text:#eceef2;--muted:#a2a8b4;--line:#2b2f37;--accent:#5fd0bc;--accent-soft:#183530;--chip:#252931}}
+:root[data-theme="dark"]{--bg:#121418;--surface:#1b1e24;--text:#eceef2;--muted:#a2a8b4;--line:#2b2f37;--accent:#5fd0bc;--accent-soft:#183530;--chip:#252931}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<header>
+<div style="max-width:880px;margin:0 auto;padding:56px 16px 28px">
+<p style="margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Software supply chain security</p>
+<h1 style="margin:0;font-size:clamp(34px,7vw,52px);line-height:1.05;letter-spacing:-.02em">John Kjell</h1>
+<p style="margin:16px 0 0;font-size:19px;max-width:640px;color:var(--text)">Engineering Manager at Docker. Co-chair of CNCF TAG Security, in-toto Steering Committee member, maintainer of Witness and Archivista, and part of the first OpenSSF Ambassador cohort.</p>
+<p style="margin:14px 0 0;color:var(--muted);max-width:640px">Talks on attestations, provenance, signing and keeping open source maintainers afloat, recorded at KubeCon, Open Source Summit, Open Source SecurityCon and friends.</p>
+<p style="margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap">
+<a href="#talks" style="text-decoration:none;background:var(--accent);color:var(--bg);padding:9px 16px;border-radius:999px;font-weight:600;font-size:15px">Watch the talks</a>
+<a href="https://www.linkedin.com/in/john-kjell/" style="text-decoration:none;border:1px solid var(--line);color:var(--text);padding:9px 16px;border-radius:999px;font-size:15px">LinkedIn</a>
+<a href="https://sessionize.com/john-kjell" style="text-decoration:none;border:1px solid var(--line);color:var(--text);padding:9px 16px;border-radius:999px;font-size:15px">Sessionize</a>
+</p>
+</div>
+</header>
+
+<style>
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.sec h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:36px 0 14px;font-weight:600}
+.list{display:grid;gap:12px}
+.talk{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:6px 18px;align-items:start}
+.talk h3{margin:0;font-size:18px;line-height:1.3}
+.talk h3 a{color:var(--text);text-decoration:none}
+.talk h3 a:hover{color:var(--accent)}
+.meta{grid-column:1;color:var(--muted);font-size:14px}
+.with{grid-column:1;font-size:14px;color:var(--muted)}
+.tags{grid-column:1;display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:12px;background:var(--chip);border-radius:6px;padding:2px 8px;color:var(--muted)}
+.watch{grid-column:2;grid-row:1 / span 3;text-decoration:none;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.alt{font-size:13px}
+@media (max-width:560px){.talk{grid-template-columns:1fr}.watch{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}}
+</style>
+<section class="sec wrap" id="talks">
+<h2>Talks</h2>
+<div class="list">
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=U8cGWADoOJQ">Mythos vs Maintainers: Drowning in the Vulnerability Tsunami</a></h3>
+<div class="meta">Nov 2026 · 37 min · CNCF</div>
+<div class="with">with Fabian Kammel</div>
+<a class="watch" href="https://www.youtube.com/watch?v=U8cGWADoOJQ">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=QbwnkXacKF0">Conference‑Driven Development: Discovery Engines or Disappointing Disasters?</a></h3>
+<div class="meta">Maintainer Summit, KubeCon + CloudNativeCon North America · Nov 2025 · 33 min · CNCF</div>
+<div class="with">with Brandt Keller</div>
+<a class="watch" href="https://www.youtube.com/watch?v=QbwnkXacKF0">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=hxtSzRB9FtY">Safely Sourcing OSS: Beyond 0 CVEs</a></h3>
+<div class="meta">Atlanta · Nov 2025 · 29 min · CNCF</div>
+<a class="watch" href="https://www.youtube.com/watch?v=hxtSzRB9FtY">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=Pyzn2HaIKuw">Dirty Dancing: Untrustworthy SLSA Build Provenance</a></h3>
+<div class="meta">Open Source SecurityCon North America · Nov 2025 · 23 min · CNCF</div>
+<div class="alt">Also on <a href="https://www.youtube.com/watch?v=5quTZePwefw">OpenSSF</a></div>
+<a class="watch" href="https://www.youtube.com/watch?v=Pyzn2HaIKuw">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=26p_qvuCy-s">Identity-based Trust: Till Death Do We Part?</a></h3>
+<div class="meta">KubeCon + CloudNativeCon Europe · Apr 2025 · 28 min · CNCF</div>
+<div class="with">with Kairo De Araujo</div>
+<a class="watch" href="https://www.youtube.com/watch?v=26p_qvuCy-s">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=YkW95BwKTLU">Chain Reaction: Remixing CNCF’s Supply Chain Security Guide for 2025</a></h3>
+<div class="meta">Open Source Summit Europe · Aug 2025 · 33 min · Linux Foundation</div>
+<a class="watch" href="https://www.youtube.com/watch?v=YkW95BwKTLU">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=26IUZcol4O0">The Chain of Command: Building Trust Across Public Sector Software Pipelines</a></h3>
+<div class="meta">Open Source Summit Europe · Aug 2025 · 43 min · Linux Foundation</div>
+<a class="watch" href="https://www.youtube.com/watch?v=26IUZcol4O0">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=4ZsdNUJyZXU">Your SBOM Is Lying To You: Let’s Make It Honest</a></h3>
+<div class="meta">Open Source Summit Europe · Aug 2025 · 41 min · Linux Foundation</div>
+<div class="with">with Justin Cappos</div>
+<a class="watch" href="https://www.youtube.com/watch?v=4ZsdNUJyZXU">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=78O1--lasPg">Demystify Modern Signing: Keys, Certs, and Envelopes</a></h3>
+<div class="meta">CloudNativeSecurityCon North America · Jun 2024 · 33 min · CNCF</div>
+<a class="watch" href="https://www.youtube.com/watch?v=78O1--lasPg">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=-tGn0kEeA4M">Secure Release Processes with in-toto Policy Verification</a></h3>
+<div class="meta">Maintainer track, KubeCon + CloudNativeCon North America · Nov 2024 · 33 min · CNCF</div>
+<div class="with">with Aditya Sirish A Yelgundhalli</div>
+<a class="watch" href="https://www.youtube.com/watch?v=-tGn0kEeA4M">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=b_ImE70Vhd8">A Step Closer to in-toto’lly Secure: Using in-toto and OPA Gatekeeper to Verify Artifact Integrity</a></h3>
+<div class="meta">Open Source Summit North America · Apr 2024 · 45 min · Linux Foundation</div>
+<div class="with">with Tom Meadows</div>
+<a class="watch" href="https://www.youtube.com/watch?v=b_ImE70Vhd8">Watch</a></article>
+
+</div>
+</section>
+
+<style>
+.foot{max-width:880px;margin:0 auto;padding:40px 16px 56px;color:var(--muted);font-size:14px}
+</style>
+<section class="sec wrap" id="panels">
+<h2>Panels and keynotes</h2>
+<div class="list">
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=ZUH7Ake0GWY">OpenSSF Tabletop Exercise (TTX) Panel</a></h3>
+<div class="meta">OpenSSF Community Day North America · Jul 2025 · 1 hr 6 min · OpenSSF</div>
+<div class="with">with Seth Larson, Mihai Maruseac, Yesenia Yser and Megan Knight, moderated by CRob</div>
+<a class="watch" href="https://www.youtube.com/watch?v=ZUH7Ake0GWY">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=LdjJf53M8qE">Keynote: TAG Security, You’re It!</a></h3>
+<div class="meta">CloudNativeSecurityCon North America keynote · Jun 2024 · 17 min · CNCF</div>
+<div class="with">with Marina Moore, Brandt Keller, Michael Lieberman and Eddie Knight</div>
+<a class="watch" href="https://www.youtube.com/watch?v=LdjJf53M8qE">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=T_ABA749zro">It’s Not Just About SBOMs: Perspectives on Cloud Native Supply Chain Security</a></h3>
+<div class="meta">Maintainer panel · Mar 2024 · 35 min · CNCF</div>
+<div class="with">with Michael Lieberman, Dana Wang, Marina Moore and Arnaud Le Hors</div>
+<a class="watch" href="https://www.youtube.com/watch?v=T_ABA749zro">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=h0sFU8J27_c">6 Months In: (Building and) Using the OpenSSF Security Toolbelt</a></h3>
+<div class="meta">Open Source Summit North America · Apr 2024 · 36 min · Linux Foundation</div>
+<div class="with">with Sarah Evans and CRob</div>
+<a class="watch" href="https://www.youtube.com/watch?v=h0sFU8J27_c">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=OZhcpWxzJaA">DEI for the OpenSSF Community</a></h3>
+<div class="meta">Open Source Summit North America · Apr 2024 · 25 min · OpenSSF</div>
+<div class="with">with Mo McElaney, Jay White, Chan Voong and Marcela Melara</div>
+<a class="watch" href="https://www.youtube.com/watch?v=OZhcpWxzJaA">Watch</a></article>
+
+</div>
+</section>
+
+<section class="sec wrap" id="hosting">
+<h2>Hosting</h2>
+<div class="list">
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=G6Ewz75RlRg">Open Source SecurityCon: Welcome and Opening Remarks</a></h3>
+<div class="meta">Open Source SecurityCon North America · Nov 2025 · 7 min · CNCF</div>
+<div class="with">Program committee co-chair, with Marina Moore</div>
+<div class="alt">Also on <a href="https://www.youtube.com/watch?v=33M2g_-JhMI">OpenSSF</a></div>
+<a class="watch" href="https://www.youtube.com/watch?v=G6Ewz75RlRg">Watch</a></article>
+
+<article class="talk"><h3><a href="https://www.youtube.com/watch?v=mkhPc_1neuI">Open Source SecurityCon: Closing Remarks</a></h3>
+<div class="meta">Open Source SecurityCon North America · Nov 2025 · 2 min · CNCF</div>
+<div class="with">Program committee co-chair, with Marina Moore</div>
+<div class="alt">Also on <a href="https://www.youtube.com/watch?v=KetOOVNClaA">OpenSSF</a></div>
+<a class="watch" href="https://www.youtube.com/watch?v=mkhPc_1neuI">Watch</a></article>
+
+</div>
+</section>
+
+<footer class="foot">18 recordings from the CNCF, Linux Foundation and OpenSSF YouTube channels.</footer>
+</body>
+</html>
